@@ -4,6 +4,9 @@ https://de.slideshare.net/daverage/gamification-elements-and-mechanics
 ## Periodic table of gamification
 https://romanrackwitz.de/periodic-table-of-gamification/
 
+## Octalysis – the complete Gamification framework
+https://yukaichou.com/gamification-examples/octalysis-complete-gamification-framework/
+
 ## OJOO (extract)
 
 #### 1. Media content
