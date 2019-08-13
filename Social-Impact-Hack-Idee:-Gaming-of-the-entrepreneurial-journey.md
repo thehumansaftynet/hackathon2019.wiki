@@ -1,4 +1,3 @@
-# Social Impact Hack Idee: Gaming of the entrepreneurial journey 
 
 ## THE ENTREPRENEURIAL JOURNEY - An Interactive Online and Offline Game (not just) For Refugee
 
