@@ -1,4 +1,4 @@
-# Game App - Storyline Gründung:
+# Game App - Storyline Gründung
 
 Diese Schritte führen zu einer erfolgreichen Gründung (als Methode ein Vorschlag, es gibt auch andere):
 
