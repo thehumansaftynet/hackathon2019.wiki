@@ -1,4 +1,3 @@
-
 ## THE ENTREPRENEURIAL JOURNEY - An Interactive Online and Offline Game (not just) For Refugee
 
 #### Proposal Summary
